@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+	<Project Path="tests/ScraperApi.Tests/ScraperApi.Tests.csproj" />
+  </Folder>
+  <Project Path="ScraperApi.csproj" />
+</Solution>

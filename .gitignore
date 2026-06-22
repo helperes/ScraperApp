@@ -1,0 +1,16 @@
+## .NET build output
+bin/
+obj/
+.vs/
+*.user
+
+## Rider / VS
+.idea/
+
+## Node / SPA
+src/client/node_modules/
+src/client/dist/
+
+## OS
+.DS_Store
+Thumbs.db
