@@ -1,4 +1,4 @@
-# InfoTrack — Solicitor Finder
+# Solicitor Finder
 
 A .NET 10 Web API + React/TypeScript SPA that scrapes conveyancing solicitor
 contact details by location from [solicitors.com](https://www.solicitors.com/),
